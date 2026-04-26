@@ -1,0 +1,31 @@
+# Eclipse workspace metadata
+.metadata/
+**/.metadata/
+
+# Eclipse build output
+Debug/
+Release/
+**/Debug/
+**/Release/
+
+# Build artifacts
+*.o
+*.obj
+*.exe
+*.out
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+*.d
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
